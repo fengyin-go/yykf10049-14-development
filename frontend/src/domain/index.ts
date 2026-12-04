@@ -11,6 +11,7 @@ import * as chain from './chain'
 import * as label from './label'
 import * as preserve from './preserve'
 import * as checklist from './checklist'
+import * as requisition from './requisition'
 import * as sync from './sync'
 import * as duplicate from './duplicate'
 import * as blind from './blind'
@@ -33,6 +34,7 @@ const DOMAINS = {
   label,
   preserve,
   checklist,
+  requisition,
   sync,
   duplicate,
   blind,
